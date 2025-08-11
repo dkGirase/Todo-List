@@ -1,0 +1,24 @@
+Done---1)Have a close icon on the Create Todo List popup and when i click on this close icon popup will be close
+Done---2)Edit of Item should be in place of the item in the list within an input element insated of popup. On press of enter the item will be edited 
+Done---3)it has also have validation we cant add duplicate item in this.
+Done --4)Edit title of a Todo List option must be present. It will   save a lot of clicks.
+Done---5)Add uniqueness for Todo Items within a Todo List
+Done---6)On Click of New Button it should autofocus on the Input element in the Create Todo List Popup and On hitting enter should add a new Todo List from the Create Todo List Popup
+Done---7)Open Todo List in a new tab and On opening Todo List in a new tab it should not have the Delete Todo List or Open in a new tab options
+Done---9)When all the items in the list are marked as complete:
+    There should be a toaster shown to the user with the message:
+        Yay! All items in <Todo List Title> are marked as complete. You can safely delete the list.
+    If user clicks on the delete icon. The full list should be directly deleted.
+Done---8)Only when any item in the list is incomplete means unchecked, then show the confirm delete popup with the below  message.
+    <Todo List Title> contains incomplete items. Are you sure you want to delete it?
+
+
+
+Done---Show the error of duplicate items in a todo list in place itself instead of alert
+Done---Show the error of duplicate titles of a todo list in place itself instead of alert
+Done---Delete Todo List should have a Confirm Delete Popup instead of Alert
+Done---Message to show Todo List title in Toaster:
+    Yay! All items in <Todo List Title> are marked as complete. You can safely delete the list.
+Done---Message to show Todo List Title in the Confirm Delete Popup.
+    <Todo List Title> contains incomplete items. Are you sure you want to delete it?
+Done---Create Todo List Popup must look like the earlier one
